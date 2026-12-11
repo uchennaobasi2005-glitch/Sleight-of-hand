@@ -1,0 +1,23 @@
+Pot odds tell you the minimum chance your hand needs to win for a call to break even. If the bet is small relative to the pot, you need less equity to justify continuing; if the bet is large relative to the pot, you need much more.
+
+Position is power. Acting last means you see what everyone else does before you decide, so hands that are too weak to play from early position are often fine from the button or cutoff.
+
+Premium hands (big pairs, big suited aces) lose value when you only call with them. Raising builds the pot while you likely have the best hand, and it protects against opponents who would otherwise see a cheap flop and outdraw you.
+
+Calling a big bet with a weak or trash hand out of curiosity is one of the most common and most expensive leaks in low-stakes poker. If the pot odds don't justify it and the hand tier is weak, folding preserves your stack for a better spot.
+
+Suited connectors and suited one-gappers play best in position and multiway pots where their implied odds (the extra money you can win if you hit a big hand) are high; they play poorly as a call into a short-handed, aggressive pot.
+
+Stack depth changes correct strategy. With a short stack, speculative hands that need to improve lose value because you can't realize their implied odds; with a deep stack, those same hands gain value.
+
+Playing too many hands from early position is a common beginner leak, because you have to act before most of the table and give up the information advantage that position provides.
+
+Folding is free. A player who never folds a borderline hand is giving up equity over the long run, even if any individual fold feels passive in the moment.
+
+Blind defense (calling or re-raising from the blinds) should be wider than from other positions because you've already invested chips in the pot, improving your pot odds, but it should still respect hand strength against the raiser's likely range.
+
+Results-based thinking -- judging a decision only by whether you won or lost the hand -- is misleading. A correct decision can lose due to variance, and an incorrect decision can win; decision quality should be judged against the information available at the time, not the outcome.
+
+Tilt (playing worse after a bad result) often shows up as looser calls and bigger bluffs right after a loss. Tracking decision scores over time, rather than just results, makes this pattern visible instead of invisible.
+
+Aggression with strong hands and discipline with weak ones is the core of sound preflop strategy; most losing players have this backwards, calling too much with weak hands and under-betting their strong ones.
